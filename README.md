@@ -17,3 +17,8 @@ Site estático (HTML/CSS/JS), sem etapa de build.
 
 ## Contato
 WhatsApp: +55 61 99161-2938; E-mail: contato@tarcisiobezerra.adv.br.
+
+## Revisão de ícones (15/12/2026)
+- Todos os 5 links de WhatsApp usam um único SVG local, sem CDN, com símbolo de WhatsApp e tratamento verde/branco.
+- SVG: Font Awesome Free 6.7.2, ícone de marca WhatsApp (CC BY 4.0; https://fontawesome.com/license/free). O arquivo original do kit da Meta não pôde ser baixado neste ambiente. Para substituição por um arquivo diretamente do kit oficial, consulte https://www.meta.com/brand/resources/whatsapp/whatsapp-brand/ e substitua whatsapp.svg pela versão branca do glifo.
+- URLs e mensagens predefinidas originais preservadas.
