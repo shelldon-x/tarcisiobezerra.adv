@@ -1,24 +1,16 @@
-# Tarcísio Bezerra Advocacia — versão para testes Vercel
+# Tarcísio Bezerra Advocacia — produção
 
-Site estático (HTML/CSS/JS), sem etapa de build.
+Site estático, sem build. Versão 15/12/2026.
 
-## Publicação
-1. Extraia o ZIP.
-2. Importe a pasta como novo projeto no Vercel ou publique via `vercel` dentro da pasta.
-3. Framework Preset: **Other**. Build Command: vazio. Output Directory: vazio (raiz).
-4. Abra o URL de preview e teste as imagens, navegação e WhatsApp em celular.
+## Vercel
+- Extraia o ZIP na raiz do repositório. Framework Preset: Other; Build Command e Output Directory: padrão/vazios.
+- Domínio canônico adotado: https://tarcisiobezerra.adv.br/. Caso use outro domínio, atualize canonical, Open Graph, JSON-LD, sitemap e robots.txt.
+- Configure o domínio na Vercel, HTTPS e redirecionamento de www para o domínio canônico. Desative Deployment Protection no domínio público e verifique se não há X-Robots-Tag: noindex na resposta de produção.
+- Após deploy, verifique https://tarcisiobezerra.adv.br/robots.txt e /sitemap.xml; envie o sitemap no Google Search Console e no Bing Webmaster Tools. Solicite indexação da página inicial. Mantenha a opção de IA generativa da Pesquisa Google habilitada, se disponível.
 
-## Antes do domínio definitivo
-- `robots.txt` bloqueia indexação enquanto o site está em testes. Substitua por `Allow: /` ao publicar definitivamente.
-- Ative a caixa `contato@tarcisiobezerra.adv.br` no provedor de e-mail.
-- Confirme com Tarcísio as áreas efetivamente atendidas e as regras profissionais aplicáveis.
-- Configure URL canônica, imagem Open Graph absoluta e política de privacidade se necessário.
-- As fotografias são imagens geradas por IA a partir de referências fornecidas; validar autorização de uso e fidelidade antes da divulgação.
-
-## Contato
-WhatsApp: +55 61 99161-2938; E-mail: contato@tarcisiobezerra.adv.br.
-
-## Revisão de ícones (15/12/2026)
-- Todos os 5 links de WhatsApp usam um único SVG local, sem CDN, com símbolo de WhatsApp e tratamento verde/branco.
-- SVG: Font Awesome Free 6.7.2, ícone de marca WhatsApp (CC BY 4.0; https://fontawesome.com/license/free). O arquivo original do kit da Meta não pôde ser baixado neste ambiente. Para substituição por um arquivo diretamente do kit oficial, consulte https://www.meta.com/brand/resources/whatsapp/whatsapp-brand/ e substitua whatsapp.svg pela versão branca do glifo.
-- URLs e mensagens predefinidas originais preservadas.
+## Validação antes de disponibilizar publicamente
+- Confirmar funcionamento do e-mail contato@tarcisiobezerra.adv.br e WhatsApp (61) 99161-2938.
+- Confirmar inscrição OAB, trajetória, formação, autorização de uso dos retratos com IA, regiões e possibilidade de atendimento. Em especial, validar impedimentos/incompatibilidades decorrentes de cargo público (Lei 8.906/1994, arts. 27–30), regras de publicidade e conflitos de interesses. O site não atribui endereço físico a Asa Sul ou Asa Norte.
+- Revisar aviso de privacidade conforme o tratamento real, provedor de hospedagem e canais utilizados. Não foram adicionados pixels, analytics ou formulários.
+- Robots aberto a todos os agentes, inclusive buscadores e crawlers de IA, também para treinamento conforme as políticas dos respectivos serviços. Isso não assegura indexação, ranking nem citação por IA.
+- O ícone WhatsApp local da versão anterior foi preservado: Font Awesome Free 6.7.2, CC BY 4.0, https://fontawesome.com/license/free. Não é um arquivo baixado diretamente do kit Meta.
